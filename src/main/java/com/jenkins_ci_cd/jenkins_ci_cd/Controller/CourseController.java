@@ -26,7 +26,7 @@ public class CourseController {
         Map<String, String> response = new HashMap<>();
         response.put("course", courseName);
         response.put("status", "success");
-        response.put("year", "2026");
+        response.put("year", "2026-2");
 
         return new ResponseEntity<>(response, HttpStatus.OK);
     }
